@@ -7,8 +7,8 @@
 		aliens: "Aliens", sortingrobots: "Sorting Robots", bucketmadness: "Pockets", change: "Change", tipscales: "Tip the Scales", gorilla: "Gorilla", pickpocket: "Pickpocket", wolves: "Wolves", didi: "Pinpoint",
 		dino: "Dino", dinoback: "Dino N-Back",
 		movingcards: "Moving Cards", mosaic: "Mosaic", lighthouse: "Lighthouse", taxi: "Taxi", storm: "Storm",
-		guidem: "Valet", pneumo: "Pneumo", parkem: "Detour", ants: "Ants", whack: "Whack", ptbits: "Nudge",
-		typit: "Typit", couples: "Couples", friends: "Friends", weris: "Weris", polkadots: "Polka Dots", mmm: "Mind Palace",
+		guidem: "Valet", pneumo: "Air Tubes", parkem: "Detour", ants: "Ants", whack: "Whack", ptbits: "Nudge",
+		typit: "Night Wire", couples: "Couples", friends: "Friends", weris: "Weris", polkadots: "Polka Dots", mmm: "Mind Palace",
 		lightsout: "Lights Out", deliverem: "Dispatch", delemfp: "Headlights"
 	};
 	var GAMES = Object.keys(NAMES);
